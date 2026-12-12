@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Calendar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calendar">
+
+        <div class="header">
+            <button id="prev">❮</button>
+            <h2 class="month"></h2>
+            <button id="next">❯</button>
+        </div>
+
+        <div class="weekdays">
+            <div>Sun</div>
+            <div>Mon</div>
+            <div>Tue</div>
+            <div>Wed</div>
+            <div>Thu</div>
+            <div>Fri</div>
+            <div>Sat</div>
+        </div>
+
+        <div class="days"></div>
+
+    </div>
+
+    <div class="event-popup" id="eventPopup">
+
+        <h3>Add Event</h3>
+
+        <p id="selectedDate"></p>
+
+        <select id="eventType">
+            <option value="">Select Event</option>
+            <option value="birthday">Birthday 🎂</option>
+            <option value="anniversary">Anniversary ❤️</option>
+        </select>
+
+        <button id="saveEvent">Save</button>
+        <button id="closePopup">Cancel</button>
+
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
